@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Cafe/static/css/main.d96e8af5.css",
+    "main.js": "/Cafe/static/js/main.e3aa379f.js",
+    "index.html": "/Cafe/index.html",
+    "main.d96e8af5.css.map": "/Cafe/static/css/main.d96e8af5.css.map",
+    "main.e3aa379f.js.map": "/Cafe/static/js/main.e3aa379f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d96e8af5.css",
+    "static/js/main.e3aa379f.js"
+  ]
+}
